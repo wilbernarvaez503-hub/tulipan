@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramo de tulipanes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene" aria-label="Animacion de un ramo de tulipanes">
+    <audio class="soundtrack" src="la-vie-en-rose.mp4" loop preload="auto"></audio>
+    <div class="ambient">
+      <span class="glow glow-one"></span>
+      <span class="glow glow-two"></span>
+      <span class="glow glow-three"></span>
+      <div class="particles" aria-hidden="true"></div>
+    </div>
+    <div class="celestial" aria-hidden="true">
+      <span class="sun"></span>
+      <span class="moon"></span>
+      <span class="stars"></span>
+    </div>
+    <div class="petal-rain" aria-hidden="true"></div>
+
+    <section class="stage">
+      <h1>Tulipanes</h1>
+      <div class="camera">
+        <div class="bouquet" aria-hidden="true">
+          <div class="tulips"></div>
+          <div class="wrap">
+            <span class="paper paper-left"></span>
+            <span class="paper paper-right"></span>
+            <span class="paper paper-front"></span>
+            <span class="ribbon ribbon-band"></span>
+            <span class="ribbon ribbon-knot"></span>
+            <span class="ribbon ribbon-tail-left"></span>
+            <span class="ribbon ribbon-tail-right"></span>
+          </div>
+          <span class="shadow"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="love-message" aria-live="polite">
+      <p>si con un ramo no es suficiente para enamorarte</p>
+      <strong>te daré un jardín entero</strong>
+    </section>
+
+    <section class="garden-scene" aria-label="Jardin enorme de tulipanes">
+      <div class="garden-sky" aria-hidden="true"></div>
+      <div class="field-photo" aria-hidden="true"></div>
+      <div class="garden-field" aria-hidden="true"></div>
+    </section>
+
+    <button class="music-toggle" type="button" aria-label="Activar musica">
+      <span>Musica</span>
+    </button>
+
+    <button class="replay" type="button" aria-label="Repetir animacion">
+      <span>Repetir</span>
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
